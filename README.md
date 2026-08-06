@@ -100,4 +100,12 @@ The model performance was evaluated using:
 The results show that the model can predict heart disease cases with a reasonable accuracy based on the given medical features.
 
 
+👩‍💻 Author
+Mariyaanam Kureshi
+Data Science Enthusiast | Machine Learning Learner
+🔗 GitHub: mariyakureshi-star
+
+
+
+
 For future improvements and possible enhancements, refer to [Future_Improvements.md](Future_Improvements.md).
