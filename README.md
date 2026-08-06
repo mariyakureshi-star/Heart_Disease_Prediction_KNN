@@ -103,7 +103,7 @@ The results show that the model can predict heart disease cases with a reasonabl
 👩‍💻 Author
 Mariyaanam Kureshi
 Data Science Enthusiast | Machine Learning Learner
-🔗 GitHub: mariyakureshi-star
+🔗 GitHub: [mariyakureshi-star](https://github.com/mariyakureshi-star)
 
 
 
